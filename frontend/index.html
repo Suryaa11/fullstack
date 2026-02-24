@@ -1,0 +1,18 @@
+<h1>Task Manager</h1>
+
+<input type="text" id="taskInput" placeholder="Enter task">
+<button onclick="addTask()">Add Task</button>
+
+<br><br>
+
+<button onclick="setFilter('')">All</button>
+<button onclick="setFilter('pending')">Pending</button>
+<button onclick="setFilter('completed')">Completed</button>
+
+<ul id="taskList"></ul>
+
+<div>
+    <button onclick="prevPage()">Previous</button>
+    <span id="pageInfo"></span>
+    <button onclick="nextPage()">Next</button>
+</div>
